@@ -1,0 +1,4 @@
+Rust is a systems programming language.
+Rust provides memory safety.
+Python is also a programming language.
+Learning Rust is interesting.
